@@ -15,4 +15,4 @@ python = ">=3.8"
 numpy = ">=1.18.1"
 
 [tool.poetry.dev-dependencies]
-pytest = "^6.0"
+pytest = "^8.3"
